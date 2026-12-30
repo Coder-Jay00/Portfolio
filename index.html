@@ -5,11 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Jay Thakkar - CSE Student & Cybersecurity Enthusiast. Building secure digital solutions.">
+        content="Jay Thakkar — Software & Mobile App Developer building practical AI-powered products, full-stack web apps, and native Android experiences.">
     <meta name="keywords"
-        content="Jay Thakkar, Cybersecurity, Web Developer, App Developer, Portfolio, Python, Kotlin, Flask">
+        content="Jay Thakkar, Software Developer, App Developer, Applied AI, Full-Stack Developer, React Native, Next.js, Kotlin, Python, Gemini API, Portfolio">
     <meta name="author" content="Jay Thakkar">
-    <title>Jay Thakkar | Cybersecurity Enthusiast & Developer</title>
+    <title>Jay Thakkar | Software, App & Applied AI Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -17,7 +17,7 @@
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="icon" type="image/svg+xml"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230a0a0f' width='100' height='100' rx='20'/><text x='50' y='68' font-size='50' font-family='monospace' font-weight='bold' fill='%2300d4ff' text-anchor='middle'>JT</text></svg>">
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%2307080f' width='100' height='100' rx='20'/><text x='50' y='68' font-size='50' font-family='monospace' font-weight='bold' fill='%23818cf8' text-anchor='middle'>JT</text></svg>">
     <link rel="stylesheet" href="styles.css">
     <!-- Advanced SEO & LLM Optimization (Schema.org JSON-LD) -->
     <script type="application/ld+json">
@@ -27,55 +27,57 @@
       "name": "Jay Thakkar",
       "url": "https://jayportfolio-one.vercel.app/",
       "image": "https://jayportfolio-one.vercel.app/linkedin_preview.png",
-      "jobTitle": "Cybersecurity Intern",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Unified Mentor Private Limited"
-      },
+      "jobTitle": "Software, App & Applied AI Developer",
       "alumniOf": {
         "@type": "EducationalOrganization",
-        "name": "New LJ Institute of Engineering & Technology"
+        "name": "Gujarat Technological University (GTU) — New LJ Institute of Engineering and Technology"
       },
       "sameAs": [
         "https://github.com/Coder-Jay00",
         "https://www.linkedin.com/in/jay-thakkar-29954a274/"
       ],
       "knowsAbout": [
-        "Cybersecurity",
-        "Web Development",
-        "App Development",
+        "Software Engineering",
+        "Full-Stack Web Development",
+        "Mobile App Development",
+        "Applied AI",
+        "LLM Integration",
+        "React Native",
+        "Next.js",
         "Python",
         "Kotlin",
-        "Malware Analysis",
-        "Threat Intelligence"
+        "PostgreSQL",
+        "Machine Learning"
       ]
     }
     </script>
     
     <!-- Open Graph / Social Media Meta Tags -->
-    <meta property="og:title" content="Jay Thakkar | Cybersecurity Enthusiast & Developer">
-    <meta property="og:description" content="Jay Thakkar - CSE Student & Cybersecurity Enthusiast. Building secure digital solutions.">
+    <meta property="og:title" content="Jay Thakkar | Software, App & Applied AI Developer">
+    <meta property="og:description" content="Jay Thakkar — Software & Mobile App Developer building practical AI-powered products, full-stack web apps, and native Android experiences.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jayportfolio-one.vercel.app/">
     <meta property="og:image" content="https://jayportfolio-one.vercel.app/linkedin_preview.png">
     
     <!-- Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Jay Thakkar | Cybersecurity Enthusiast & Developer">
-    <meta name="twitter:description" content="Jay Thakkar - CSE Student & Cybersecurity Enthusiast. Building secure digital solutions.">
+    <meta name="twitter:title" content="Jay Thakkar | Software, App & Applied AI Developer">
+    <meta name="twitter:description" content="Jay Thakkar — Software & Mobile App Developer building practical AI-powered products, full-stack web apps, and native Android experiences.">
     <meta name="twitter:image" content="https://jayportfolio-one.vercel.app/linkedin_preview.png">
 </head>
 
 <body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
     <!-- Animated Background -->
-    <div class="cyber-bg">
+    <div class="ambient-bg">
         <!-- Ambient Glowing Orbs -->
         <div class="ambient-orb orb-1"></div>
         <div class="ambient-orb orb-2"></div>
         <div class="ambient-orb orb-3"></div>
+        <canvas class="neural-canvas" id="neuralCanvas" aria-hidden="true"></canvas>
 
-        <!-- Background layer disabled for clarity -->
-        <div class="matrix-rain" id="matrixRain"></div>
         <div class="grid-overlay"></div>
     </div>
 
@@ -88,7 +90,6 @@
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#home" class="nav-link active">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#experience" class="nav-link">Experience</a></li>
@@ -109,7 +110,7 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="container hero-container">
+        <div class="container hero-container hero-grid">
             <div class="hero-content">
                 <!-- Availability Badge -->
                 <div class="hero-status">
@@ -119,18 +120,18 @@
 
                 <h1 class="hero-name">
                     Jay —<br>
-                    <span class="hero-accent">Cybersecurity</span>
-                    <span class="hero-accent">Specialist</span>
+                    <span class="hero-accent">Software &amp; App</span>
+                    <span class="hero-accent">Developer</span>
                 </h1>
 
                 <div class="hero-title-wrapper">
                     <span class="hero-title-prefix">I am a </span>
-                    <span class="typed-text" id="typedText">Security Researcher & Secure Developer</span>
+                    <span class="typed-text" id="typedText">Full-Stack &amp; Applied AI Developer</span>
                 </div>
 
                 <p class="hero-description">
-                    Securing digital landscapes through proactive threat analysis and robust system defense. 
-                    Specializing in offensive security tooling, vulnerability research, and building secure-by-design applications.
+                    Building full-stack web platforms, native &amp; cross-platform mobile apps, and practical AI-powered tools.
+                    Focused on shipping reliable software — from real-time backend systems and Android apps to Gemini LLM workflows and ML pipelines.
                 </p>
 
                 <div class="hero-cta">
@@ -138,7 +139,7 @@
                         <i class="fas fa-paper-plane"></i> Hire Me
                     </a>
                     <a href="#projects" class="btn btn-outline btn-lg">
-                        <i class="fas fa-shield-alt"></i> View Security Projects
+                        <i class="fas fa-code"></i> View Projects
                     </a>
                 </div>
 
@@ -156,6 +157,80 @@
                     </a>
                 </div>
             </div>
+
+            <!-- Interactive Engineering Showcase -->
+            <div class="hero-showcase" id="heroShowcase" aria-label="Featured architecture snippets">
+                <div class="showcase-header">
+                    <div class="showcase-dots" aria-hidden="true">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="showcase-tabs" role="tablist" aria-label="Project showcase tabs">
+                        <button type="button" class="showcase-tab active" data-tab="ai" role="tab" aria-selected="true">Applied AI</button>
+                        <button type="button" class="showcase-tab" data-tab="web" role="tab" aria-selected="false">Full-Stack</button>
+                        <button type="button" class="showcase-tab" data-tab="mobile" role="tab" aria-selected="false">Mobile App</button>
+                    </div>
+                    <span class="showcase-live"><span class="live-dot"></span>Live</span>
+                </div>
+
+                <div class="showcase-body">
+                    <!-- Tab 1: Applied AI (Solace AI) -->
+                    <div class="showcase-pane active" data-pane="ai" role="tabpanel">
+                        <div class="showcase-file"><i class="fas fa-file-code"></i> solace-ai-chat.ts</div>
+                        <pre class="showcase-code"><code><span class="tok-kw">const</span> <span class="tok-fn">respond</span> = <span class="tok-kw">async</span> (message, history) =&gt; {
+  <span class="tok-kw">if</span> (<span class="tok-fn">hasCrisisSignal</span>(message)) {
+    <span class="tok-kw">return</span> <span class="tok-fn">surfaceHotlines</span>(); <span class="tok-cm">// safety first</span>
+  }
+  <span class="tok-kw">return</span> <span class="tok-fn">gemini</span>({
+    model: <span class="tok-str">'gemini-3.1-flash-lite'</span>,
+    fallback: <span class="tok-str">'gemini-3-flash-preview'</span>,
+    context: history,
+  });
+};</code></pre>
+                        <div class="showcase-footer">
+                            <span class="metric-chip"><i class="fas fa-mobile-alt"></i> Expo SDK 58</span>
+                            <span class="metric-chip"><i class="fas fa-brain"></i> Gemini API</span>
+                            <span class="metric-chip"><i class="fas fa-sync"></i> Offline Sync</span>
+                        </div>
+                    </div>
+
+                    <!-- Tab 2: Full-Stack (AuctionMe) -->
+                    <div class="showcase-pane" data-pane="web" role="tabpanel">
+                        <div class="showcase-file"><i class="fas fa-database"></i> bid-engine.sql.js</div>
+                        <pre class="showcase-code"><code><span class="tok-kw">BEGIN</span>;
+<span class="tok-kw">SELECT</span> * <span class="tok-kw">FROM</span> auctions
+ <span class="tok-kw">WHERE</span> id = <span class="tok-str">$1</span> <span class="tok-kw">FOR UPDATE</span>; <span class="tok-cm">-- row lock</span>
+
+<span class="tok-cm">// extend +30s if &lt;= 30s remain</span>
+<span class="tok-kw">await</span> <span class="tok-fn">extendIfSniping</span>(db, auctionId);
+io.<span class="tok-fn">to</span>(room).<span class="tok-fn">emit</span>(<span class="tok-str">'bid:accepted'</span>, bid);
+<span class="tok-kw">COMMIT</span>;</code></pre>
+                        <div class="showcase-footer">
+                            <span class="metric-chip"><i class="fas fa-layer-group"></i> Next.js</span>
+                            <span class="metric-chip"><i class="fas fa-database"></i> PostgreSQL</span>
+                            <span class="metric-chip"><i class="fas fa-bolt"></i> Socket.IO</span>
+                        </div>
+                    </div>
+
+                    <!-- Tab 3: Mobile App (Beats) -->
+                    <div class="showcase-pane" data-pane="mobile" role="tabpanel">
+                        <div class="showcase-file"><i class="fab fa-android"></i> BeatsPlayer.kt</div>
+                        <pre class="showcase-code"><code><span class="tok-kw">suspend fun</span> <span class="tok-fn">playTrack</span>(track: <span class="tok-type">Track</span>) {
+  <span class="tok-kw">val</span> source = roomDao.<span class="tok-fn">cachedOrRemote</span>(track)
+  exoPlayer.<span class="tok-fn">setMediaItem</span>(source)
+  lyricsEngine.<span class="tok-fn">syncTo</span>(exoPlayer)
+  themePalette.<span class="tok-fn">adaptTo</span>(track.artwork)
+  exoPlayer.<span class="tok-fn">prepare</span>()
+}</code></pre>
+                        <div class="showcase-footer">
+                            <span class="metric-chip"><i class="fas fa-code"></i> Kotlin</span>
+                            <span class="metric-chip"><i class="fas fa-play"></i> ExoPlayer</span>
+                            <span class="metric-chip"><i class="fas fa-palette"></i> Material 3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
 
         <!-- Expertise Strip -->
@@ -163,31 +238,31 @@
             <div class="container">
                 <div class="expertise-items">
                     <div class="expertise-item">
-                        <i class="fas fa-shield-alt"></i>
-                        <div>
-                            <span class="expertise-title">Cybersecurity</span>
-                            <span class="expertise-sub">Threat Analysis, SIEM</span>
-                        </div>
-                    </div>
-                    <div class="expertise-item">
                         <i class="fas fa-laptop-code"></i>
                         <div>
-                            <span class="expertise-title">Web Development</span>
-                            <span class="expertise-sub">React, Next.js, Flask</span>
+                            <span class="expertise-title">Full-Stack Web</span>
+                            <span class="expertise-sub">Next.js, React, Express, FastAPI</span>
                         </div>
                     </div>
                     <div class="expertise-item">
                         <i class="fas fa-mobile-alt"></i>
                         <div>
                             <span class="expertise-title">App Development</span>
-                            <span class="expertise-sub">Kotlin, Jetpack Compose</span>
+                            <span class="expertise-sub">React Native, Kotlin, Jetpack</span>
                         </div>
                     </div>
                     <div class="expertise-item">
-                        <i class="fas fa-tools"></i>
+                        <i class="fas fa-brain"></i>
                         <div>
-                            <span class="expertise-title">Security Tools</span>
-                            <span class="expertise-sub">YARA, Malware Analysis</span>
+                            <span class="expertise-title">Practical AI &amp; ML</span>
+                            <span class="expertise-sub">Gemini API, LLM Workflows, scikit-learn</span>
+                        </div>
+                    </div>
+                    <div class="expertise-item">
+                        <i class="fas fa-server"></i>
+                        <div>
+                            <span class="expertise-title">Backend &amp; Systems</span>
+                            <span class="expertise-sub">PostgreSQL, Supabase, Docker, RBAC</span>
                         </div>
                     </div>
                 </div>
@@ -195,21 +270,59 @@
         </div>
     </section>
 
+    <!-- Infinite Tech Stack Marquee -->
+    <div class="tech-marquee" aria-label="Core technologies">
+        <div class="marquee-inner">
+            <div class="marquee-track">
+                <span class="marquee-pill">Next.js</span>
+                <span class="marquee-pill">React Native</span>
+                <span class="marquee-pill">Kotlin</span>
+                <span class="marquee-pill">Python</span>
+                <span class="marquee-pill">Google Gemini</span>
+                <span class="marquee-pill">PostgreSQL</span>
+                <span class="marquee-pill">Supabase</span>
+                <span class="marquee-pill">FastAPI</span>
+                <span class="marquee-pill">Socket.IO</span>
+                <span class="marquee-pill">Docker</span>
+                <span class="marquee-pill">scikit-learn</span>
+                <span class="marquee-pill">TypeScript</span>
+                <span class="marquee-pill">Express.js</span>
+                <span class="marquee-pill">Jetpack Compose</span>
+            </div>
+            <div class="marquee-track" aria-hidden="true">
+                <span class="marquee-pill">Next.js</span>
+                <span class="marquee-pill">React Native</span>
+                <span class="marquee-pill">Kotlin</span>
+                <span class="marquee-pill">Python</span>
+                <span class="marquee-pill">Google Gemini</span>
+                <span class="marquee-pill">PostgreSQL</span>
+                <span class="marquee-pill">Supabase</span>
+                <span class="marquee-pill">FastAPI</span>
+                <span class="marquee-pill">Socket.IO</span>
+                <span class="marquee-pill">Docker</span>
+                <span class="marquee-pill">scikit-learn</span>
+                <span class="marquee-pill">TypeScript</span>
+                <span class="marquee-pill">Express.js</span>
+                <span class="marquee-pill">Jetpack Compose</span>
+            </div>
+        </div>
+    </div>
+
     <!-- Highlights Section -->
     <section class="highlights-strip">
         <div class="container">
             <div class="highlights-grid">
                 <div class="highlight-item">
-                    <span class="highlight-number">4+</span>
+                    <span class="highlight-number">6+</span>
                     <span class="highlight-label">Featured Projects</span>
+                </div>
+                <div class="highlight-item">
+                    <span class="highlight-number">3</span>
+                    <span class="highlight-label">Internships</span>
                 </div>
                 <div class="highlight-item">
                     <span class="highlight-number">4</span>
                     <span class="highlight-label">Certifications</span>
-                </div>
-                <div class="highlight-item">
-                    <span class="highlight-number">2</span>
-                    <span class="highlight-label">Internships</span>
                 </div>
             </div>
         </div>
@@ -225,30 +338,28 @@
                 <div class="about-text">
                     <p class="about-intro">
                         Hey there! I'm <span class="highlight">Jay Thakkar</span>!
-                        I'm a passionate Computer Science student at <span class="highlight">New LJ
-                            Institute of Engineering & Technology</span>,
-                        with a strong focus on cybersecurity and secure systems.
+                        I'm a Computer Science student at <span class="highlight">New LJ
+                            Institute of Engineering &amp; Technology</span>,
+                        focused on shipping practical web, mobile, and AI-enabled software products.
                     </p>
                     <p>
-                        Recently, I completed my role as a <span class="highlight">Cybersecurity Intern at Unified
-                            Mentor Private Limited</span>,
-                        specializing in threat analysis, forensic reporting, and vulnerability management. I also have hands-on experience as a Frontend Developer Intern, building secure restaurant management platforms with robust data defense.
+                        I've gained hands-on experience across three internships: as an <span class="highlight">AI &amp; Machine Learning Intern</span> under the <span class="highlight">AICTE – Edunet Foundation (VOIS for Tech)</span> program, a <span class="highlight">Cybersecurity Intern at Unified Mentor Private Limited</span> building Python and Flask analysis tools, and a <span class="highlight">Frontend Developer Intern at J K Food and Hospitality</span>.
                     </p>
                     <p>
-                        I believe in developing secure-by-design applications – from engineering malware analysis engines and registry monitoring systems to auditing credential resilience and building smart IoT billing networks. Every challenge is an opportunity to harden systems and mitigate real-world risks.
+                        I enjoy building end-to-end applications — from Gemini-powered mobile companions and high-concurrency real-time web platforms to native Kotlin Android apps and leakage-free ML pipelines, always carrying over solid security-by-design habits into everything I ship.
                     </p>
                     <div class="about-stats">
                         <div class="stat-item">
-                            <span class="stat-number">4+</span>
+                            <span class="stat-number">6+</span>
                             <span class="stat-label">Projects Built</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Internships</span>
                         </div>
                         <div class="stat-item">
                             <span class="stat-number">4</span>
                             <span class="stat-label">Certifications</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number">2</span>
-                            <span class="stat-label">Internships</span>
                         </div>
                     </div>
                 </div>
@@ -269,103 +380,67 @@
         </div>
     </section>
 
-    <!-- Hobbies & Interests Section -->
-    <section id="hobbies" class="section hobbies">
-        <div class="container">
-            <h2 class="section-title">
-                <span class="title-number">02.</span> Hobbies & Interests
-            </h2>
-            <div class="hobbies-grid">
-                <div class="hobby-item">
-                    <i class="fas fa-gamepad"></i>
-                    <span>Gaming</span>
-                </div>
-                <div class="hobby-item">
-                    <i class="fas fa-chess"></i>
-                    <span>Chess</span>
-                </div>
-                <div class="hobby-item">
-                    <i class="fas fa-flag-checkered"></i>
-                    <span>CTF Challenges</span>
-                </div>
-                <div class="hobby-item">
-                    <i class="fas fa-guitar"></i>
-                    <span>Guitar</span>
-                </div>
-                <div class="hobby-item">
-                    <i class="fas fa-music"></i>
-                    <span>Music</span>
-                </div>
-                <div class="hobby-item">
-                    <i class="fas fa-baseball-ball"></i>
-                    <span>Cricket</span>
-                </div>
-                <div class="hobby-item">
-                    <i class="fas fa-code"></i>
-                    <span>Developing</span>
-                </div>
-                <div class="hobby-item">
-                    <i class="fas fa-brain"></i>
-                    <span>Learning New Things</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Skills Section -->
     <section id="skills" class="section skills">
         <div class="container">
             <h2 class="section-title">
-                <span class="title-number">03.</span> Skills & Technologies
+                <span class="title-number">02.</span> Skills & Technologies
             </h2>
             <div class="skills-grid">
                 <div class="skill-category">
                     <h3 class="category-title">
-                        <i class="fas fa-shield-alt"></i> Security
-                    </h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Cybersecurity</span>
-                        <span class="skill-tag">SIEM</span>
-                        <span class="skill-tag">REST</span>
-                        <span class="skill-tag">XSS Prevention</span>
-                        <span class="skill-tag">Threat Analysis</span>
-                        <span class="skill-tag">Vulnerability Assessment</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3 class="category-title">
-                        <i class="fas fa-code"></i> Programming Languages
+                        <i class="fas fa-code"></i> Languages
                     </h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Python</span>
+                        <span class="skill-tag">TypeScript</span>
                         <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">HTML</span>
-                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Kotlin</span>
+                        <span class="skill-tag">SQL</span>
                         <span class="skill-tag">C/C++</span>
+                        <span class="skill-tag">HTML/CSS</span>
                     </div>
                 </div>
                 <div class="skill-category">
                     <h3 class="category-title">
-                        <i class="fas fa-laptop-code"></i> Frameworks
+                        <i class="fas fa-layer-group"></i> Web &amp; Mobile Frameworks
                     </h3>
                     <div class="skill-tags">
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">React Native (Expo)</span>
                         <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">FastAPI</span>
                         <span class="skill-tag">Flask</span>
-                        <span class="skill-tag">Modular</span>
-                        <span class="skill-tag">Benchmark</span>
+                        <span class="skill-tag">Jetpack Compose</span>
                     </div>
                 </div>
                 <div class="skill-category">
                     <h3 class="category-title">
-                        <i class="fas fa-tools"></i> Cloud & Tools
+                        <i class="fas fa-brain"></i> Practical AI &amp; Data
                     </h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">GitHub</span>
-                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Google Gemini API</span>
+                        <span class="skill-tag">LLM Workflows</span>
+                        <span class="skill-tag">scikit-learn</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">ML Pipelines</span>
+                        <span class="skill-tag">Prompt Engineering</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-server"></i> Databases, Cloud &amp; Tools
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">Supabase</span>
+                        <span class="skill-tag">Socket.IO</span>
                         <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Vercel</span>
                         <span class="skill-tag">Linux</span>
-                        <span class="skill-tag">IoT</span>
-                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Git &amp; GitHub Actions</span>
+                        <span class="skill-tag">RBAC &amp; App Security</span>
                     </div>
                 </div>
             </div>
@@ -376,110 +451,190 @@
     <section id="projects" class="section projects">
         <div class="container">
             <h2 class="section-title">
-                <span class="title-number">04.</span> Featured Projects
+                <span class="title-number">03.</span> Featured Projects
             </h2>
 
             <!-- Filter Tabs -->
             <div class="project-filters">
                 <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="personal">Personal</button>
-                <button class="filter-btn" data-filter="internship">Internship</button>
-                <button class="filter-btn" data-filter="academic">Academic</button>
+                <button class="filter-btn" data-filter="ai">AI &amp; ML</button>
+                <button class="filter-btn" data-filter="web">Web &amp; Full-Stack</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
             </div>
 
             <div class="projects-grid">
 
-                <!-- PDF Sentinel -->
-                <article class="project-card featured" data-category="internship">
+                <!-- Solace AI -->
+                <article class="project-card featured" data-category="ai mobile">
                     <div class="project-image">
                         <div class="project-overlay">
                             <div class="project-links">
-                                <a href="https://pdfsentinel.vercel.app/" target="_blank" rel="noopener noreferrer"
-                                    class="project-link" aria-label="Live Demo">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                                <a href="https://github.com/Coder-Jay00/PDFSentinel" target="_blank"
+                                <a href="https://github.com/Coder-Jay00/Solace-AI" target="_blank"
                                     rel="noopener noreferrer" class="project-link" aria-label="GitHub">
                                     <i class="fab fa-github"></i>
                                 </a>
                             </div>
                         </div>
                         <div class="project-icon">
-                            <i class="fas fa-file-pdf"></i>
+                            <i class="fas fa-brain"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <div class="project-label">Security Intern — Unified Mentor</div>
-                        <h3 class="project-title">PDF Sentinel</h3>
+                        <div class="project-label">Applied AI &middot; Mobile App</div>
+                        <h3 class="project-title">Solace AI</h3>
                         <ul class="project-bullet-points">
-                            <li>Developed a highly practical toolkit for the comprehensive static and behavioral analysis of malicious PDF files, successfully identifying phishing attempts, advanced exploits, and hidden payloads.</li>
-                            <li>Engineered advanced features to systematically extract embedded objects, analyze malicious JavaScript execution, and deeply inspect file metadata to detect weaponized documents.</li>
+                            <li>Built a cross-platform AI mental wellness companion using React Native (Expo SDK 58), TypeScript, and Supabase Edge Functions powered by Google Gemini (<code>gemini-3.1-flash-lite</code> with automatic model failover).</li>
+                            <li>Implemented offline-first mood journaling with bidirectional PostgreSQL sync, interactive somatic breathing animations, Google OAuth PKCE sign-in, and an immediate crisis-safety interceptor.</li>
                         </ul>
                         <div class="project-tech">
-                            <span>Python</span>
-                            <span>YARA</span>
-                            <span>Malware Analysis</span>
+                            <span>React Native</span>
+                            <span>TypeScript</span>
+                            <span>Google Gemini</span>
+                            <span>Supabase</span>
                         </div>
                     </div>
                 </article>
 
-                <!-- Credential Attack Suite -->
-                <article class="project-card" data-category="personal">
+                <!-- AuctionMe -->
+                <article class="project-card featured" data-category="web">
                     <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Coder-Jay00/AuctionMe" target="_blank"
+                                    rel="noopener noreferrer" class="project-link" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
                         <div class="project-icon">
-                            <i class="fas fa-key"></i>
+                            <i class="fas fa-gavel"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <div class="project-label">Personal Project</div>
-                        <h3 class="project-title">Credential Attack Suite</h3>
+                        <div class="project-label">Full-Stack &middot; Real-Time Systems</div>
+                        <h3 class="project-title">AuctionMe</h3>
                         <ul class="project-bullet-points">
-                            <li>Engineered a highly modular credential auditing simulation suite to rigorously benchmark user password vulnerabilities against sophisticated dictionary, mutation, and brute-force attacks.</li>
-                            <li>Synthesized Windows SAM and Linux shadow file formats to realistically model target environments, dynamically calculating entropy and estimated crack times at 10GH/s.</li>
+                            <li>Architected a real-time online auction platform with Next.js (App Router), Express.js, Socket.IO, and PostgreSQL supporting live multi-user bidding and role-based access control (<code>BIDDER</code>, <code>HOST</code>, <code>ADMIN</code>).</li>
+                            <li>Enforced strict concurrency safety via PostgreSQL row-level locking (<code>SELECT ... FOR UPDATE</code>), atomic single-winner closing (<code>FOR UPDATE SKIP LOCKED</code>), DB-clock anti-sniping (+30s), and <code>scrypt</code> session auth.</li>
                         </ul>
                         <div class="project-tech">
-                            <span>Python</span>
-                            <span>Cryptography</span>
-                            <span>Security Audit</span>
+                            <span>Next.js</span>
+                            <span>Express.js</span>
+                            <span>Socket.IO</span>
+                            <span>PostgreSQL</span>
                         </div>
                     </div>
                 </article>
 
-                <!-- Linux PrivEsc -->
-                <article class="project-card" data-category="personal">
+                <!-- The Intelligence Brief -->
+                <article class="project-card" data-category="ai mobile">
                     <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://brief-iota.vercel.app" target="_blank" rel="noopener noreferrer"
+                                    class="project-link" aria-label="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Coder-Jay00/News" target="_blank"
+                                    rel="noopener noreferrer" class="project-link" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
                         <div class="project-icon">
-                            <i class="fab fa-linux"></i>
+                            <i class="fas fa-newspaper"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <div class="project-label">Personal Project</div>
-                        <h3 class="project-title">Linux PrivEsc</h3>
+                        <div class="project-label">AI Automation &middot; Android &amp; Web</div>
+                        <h3 class="project-title">The Intelligence Brief</h3>
                         <ul class="project-bullet-points">
-                            <li>Built an automated, high-performance security scanner specifically designed to detect and flag common Linux privilege escalation vectors within local environments.</li>
-                            <li>Performed extensive read-only behavioral analysis to meticulously identify complex system misconfigurations that could potentially allow an unauthorized attacker to gain root access.</li>
+                            <li>Built a zero-cost headless AI news pipeline in Python and GitHub Actions that scrapes tech, AI, and security feeds every 12 hours, generates context-aware briefs with Google Gemini, and syncs to Supabase.</li>
+                            <li>Delivered distraction-free digests to a web dashboard and native Jetpack Compose Android client with offline caching and automated trust badges.</li>
                         </ul>
                         <div class="project-tech">
                             <span>Python</span>
-                            <span>Linux Security</span>
-                            <span>Pentesting</span>
+                            <span>Google Gemini</span>
+                            <span>GitHub Actions</span>
+                            <span>Jetpack Compose</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Beats -->
+                <article class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="beats.html" class="project-link" aria-label="View Beats App">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-headphones-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-label">Native Android App</div>
+                        <h3 class="project-title">Beats</h3>
+                        <ul class="project-bullet-points">
+                            <li>Engineered a native Android music streaming app from the ground up in Kotlin using ExoPlayer, Room DB, Retrofit, and Coroutines for seamless online streaming and offline downloads.</li>
+                            <li>Added real-time synchronized lyrics, Material 3 dynamic artwork theming, sleep timer, and full Bluetooth media playback controls.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Kotlin</span>
+                            <span>ExoPlayer</span>
+                            <span>Room DB</span>
+                            <span>Material 3</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Water Quality Prediction & Analysis -->
+                <article class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Coder-Jay00/Water-Quality-Prediction-and-Analysis"
+                                    target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-label">AI &amp; ML Internship &mdash; AICTE &middot; VOIS</div>
+                        <h3 class="project-title">Water Quality Prediction &amp; Analysis</h3>
+                        <ul class="project-bullet-points">
+                            <li>Built a leakage-free scikit-learn ML classification pipeline across 3,276 physicochemical water samples with median imputation and feature scaling during the AICTE &ndash; Edunet Foundation (VOIS for Tech) internship.</li>
+                            <li>Benchmarked Random Forest (66.31% accuracy, 64.46% precision), Decision Tree (46.68% F1-score), and Logistic Regression models, exporting serialized <code>.pkl</code> pipelines and feature-importance insights.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>scikit-learn</span>
+                            <span>Pandas</span>
+                            <span>Jupyter</span>
                         </div>
                     </div>
                 </article>
 
                 <!-- Cartify (Co-Creator) -->
-                <article class="project-card" data-category="academic">
+                <article class="project-card" data-category="web">
                     <div class="project-image">
                         <div class="project-icon">
                             <i class="fas fa-cart-shopping"></i>
                         </div>
                     </div>
                     <div class="project-content">
-                        <div class="project-label">Academic Project</div>
+                        <div class="project-label">Full-Stack &middot; IoT Platform</div>
                         <h3 class="project-title">Cartify (Co-Creator)</h3>
                         <ul class="project-bullet-points">
-                            <li>Co-created an innovative IoT-integrated retail billing system featuring real-time dynamic inventory management, smart shopping cart tracking, and secure POS checkout.</li>
-                            <li>Enforced rigorous security monitoring for shoplifting theft, cart collision detection, and implemented a comprehensive role-based access control (RBAC) authorization framework.</li>
+                            <li>Co-created an IoT-integrated smart retail billing platform featuring real-time inventory sync, live shopping cart tracking, and WebSocket-driven POS checkout.</li>
+                            <li>Built containerized FastAPI &amp; React services with role-based access control (RBAC) and automated anomaly/collision monitoring.</li>
                         </ul>
                         <div class="project-tech">
                             <span>FastAPI</span>
@@ -504,7 +659,7 @@
     <section id="experience" class="section experience">
         <div class="container">
             <h2 class="section-title">
-                <span class="title-number">05.</span> Experience & Education
+                <span class="title-number">04.</span> Experience & Education
             </h2>
             <div class="timeline">
                 <!-- Education - Diploma -->
@@ -546,9 +701,9 @@
                     <div class="timeline-content">
                         <span class="timeline-date">2024 - 2027</span>
                         <h3 class="timeline-title">Bachelor of Engineering</h3>
-                        <p class="timeline-company">New LJ Institute of Engineering and Technology, LJ University</p>
+                        <p class="timeline-company">Gujarat Technological University (GTU) — New LJ Institute of Engineering and Technology</p>
                         <p class="timeline-description">
-                            Pursuing my Bachelor's degree with a focus on computer science engineering, threat management, and secure web architectures.
+                            Pursuing my Bachelor's degree in Computer Science Engineering with a focus on software engineering, mobile/web architectures, and applied AI.
                         </p>
                     </div>
                 </div>
@@ -563,7 +718,22 @@
                         <h3 class="timeline-title">Cybersecurity Intern</h3>
                         <p class="timeline-company">Unified Mentor Private Limited</p>
                         <p class="timeline-description">
-                            Conducted comprehensive security assessments, executed system vulnerability analyses, and built secure monitoring frameworks for active development pipelines.
+                            Engineered Python and Flask security automation &amp; analysis tools (including PDF Sentinel), executed system assessments, and integrated secure coding practices into development pipelines.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Experience - AICTE Edunet / VOIS -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Nov 2026 - Dec 2026</span>
+                        <h3 class="timeline-title">AI &amp; Machine Learning Intern</h3>
+                        <p class="timeline-company">AICTE &ndash; Edunet Foundation (VOIS for Tech)</p>
+                        <p class="timeline-description">
+                            Completed the VOIS AICTE Batch 2 program; built and benchmarked leakage-free scikit-learn classification pipelines for water potability prediction and analysis across 3,276 samples.
                         </p>
                     </div>
                 </div>
@@ -575,7 +745,7 @@
     <section id="certifications" class="section certifications">
         <div class="container">
             <h2 class="section-title">
-                <span class="title-number">06.</span> Certifications
+                <span class="title-number">05.</span> Certifications
             </h2>
             <div class="certs-grid">
                 <div class="cert-card">
@@ -606,52 +776,52 @@
     <section id="services" class="section services">
         <div class="container">
             <h2 class="section-title">
-                <span class="title-number">07.</span> Services
+                <span class="title-number">06.</span> Services
             </h2>
             <p class="section-subtitle">Looking to collaborate? Here's how I can help:</p>
             <div class="services-grid">
                 <div class="service-card">
                     <div class="service-icon">
-                        <i class="fas fa-user-shield"></i>
+                        <i class="fas fa-laptop-code"></i>
                     </div>
-                    <h3 class="service-title">Cybersecurity Consulting</h3>
+                    <h3 class="service-title">Full-Stack Web Development</h3>
                     <p class="service-description">
-                        Professional vulnerability assessments, threat modeling, and infrastructure audits to harden your security posture.
+                        Building responsive, production-ready web platforms with clean architecture, real-time APIs, and reliable databases.
                     </p>
                     <ul class="service-features">
-                        <li><i class="fas fa-check"></i> VAPT Analysis</li>
-                        <li><i class="fas fa-check"></i> Incident Response</li>
-                        <li><i class="fas fa-check"></i> Compliance Audits</li>
+                        <li><i class="fas fa-check"></i> Next.js &amp; React Apps</li>
+                        <li><i class="fas fa-check"></i> Real-Time APIs &amp; Databases</li>
+                        <li><i class="fas fa-check"></i> Production Deployment</li>
                     </ul>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">
-                        <i class="fas fa-code-branch"></i>
+                        <i class="fas fa-mobile-alt"></i>
                     </div>
-                    <h3 class="service-title">Secure Development</h3>
+                    <h3 class="service-title">Mobile App Development</h3>
                     <p class="service-description">
-                        Building high-performance, secure-by-design applications with integrated security testing (DevSecOps).
+                        Crafting smooth cross-platform and native Android applications designed for performance and offline reliability.
                     </p>
                     <ul class="service-features">
-                        <li><i class="fas fa-check"></i> Secure API Design</li>
-                        <li><i class="fas fa-check"></i> OWASP Top 10 Defense</li>
-                        <li><i class="fas fa-check"></i> Code Security Review</li>
+                        <li><i class="fas fa-check"></i> React Native &amp; Expo</li>
+                        <li><i class="fas fa-check"></i> Native Android (Kotlin)</li>
+                        <li><i class="fas fa-check"></i> Offline-First &amp; Cloud Sync</li>
                     </ul>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">
-                        <i class="fas fa-handshake"></i>
+                        <i class="fas fa-brain"></i>
                     </div>
-                    <h3 class="service-title">Freelance Projects</h3>
+                    <h3 class="service-title">Practical AI Integration</h3>
                     <p class="service-description">
-                        Collaborating on specialized security tools and custom software solutions tailored to your needs.
+                        Embedding practical LLM workflows, automation pipelines, and applied ML models directly into usable software products.
                     </p>
                     <ul class="service-features">
-                        <li><i class="fas fa-check"></i> Custom Tooling</li>
-                        <li><i class="fas fa-check"></i> Technical Research</li>
-                        <li><i class="fas fa-check"></i> System Automation</li>
+                        <li><i class="fas fa-check"></i> Gemini &amp; LLM Features</li>
+                        <li><i class="fas fa-check"></i> Automated AI Pipelines</li>
+                        <li><i class="fas fa-check"></i> Applied ML &amp; Prototyping</li>
                     </ul>
                 </div>
             </div>
@@ -662,7 +832,7 @@
     <section id="contact" class="section contact">
         <div class="container">
             <h2 class="section-title">
-                <span class="title-number">08.</span> Get In Touch
+                <span class="title-number">07.</span> Get In Touch
             </h2>
             <div class="contact-content contact-grid">
                 <div class="contact-info">

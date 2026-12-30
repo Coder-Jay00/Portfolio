@@ -3,12 +3,12 @@
 % Compile with: pdflatex resume.tex
 %-------------------------
 
-\documentclass[a4paper,11pt]{article}
+\documentclass[a4paper,10pt]{article}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[margin=0.7in]{geometry}
+\usepackage[margin=0.55in]{geometry}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{hyperref}
@@ -17,11 +17,11 @@
 \usepackage{tabularx}
 
 % ---- Colors ----
-\definecolor{accent}{HTML}{0077B5}
-\definecolor{darktext}{HTML}{1A1A2E}
-\definecolor{subtext}{HTML}{444444}
-\definecolor{lighttext}{HTML}{666666}
-\definecolor{ruleline}{HTML}{CCCCCC}
+\definecolor{accent}{HTML}{4F46E5}
+\definecolor{darktext}{HTML}{111827}
+\definecolor{subtext}{HTML}{374151}
+\definecolor{lighttext}{HTML}{4B5563}
+\definecolor{ruleline}{HTML}{CBD5E1}
 
 % ---- Hyperlink setup ----
 \hypersetup{
@@ -30,7 +30,7 @@
     urlcolor=accent,
     pdfauthor={Jay Thakkar},
     pdftitle={Jay Thakkar - Resume},
-    pdfsubject={Cybersecurity \& Development}
+    pdfsubject={Software, App \& Applied AI Development}
 }
 
 % ---- Section formatting ----
@@ -40,49 +40,50 @@
   {}
   [\color{ruleline}\titlerule]
 
-\titlespacing*{\section}{0pt}{14pt}{8pt}
+\titlespacing*{\section}{0pt}{10pt}{5pt}
 
 % ---- Custom commands ----
 \newcommand{\resumeEntry}[4]{
   \noindent
   \begin{tabularx}{\textwidth}{@{}X r@{}}
-    \textbf{#1} & \textcolor{subtext}{\small #2} \\
+    \textbf{#1} & \textcolor{accent}{\small #2} \\
     \textit{\textcolor{subtext}{#3}} & \\
   \end{tabularx}
-  \begin{itemize}[leftmargin=16pt, itemsep=2pt, topsep=2pt, parsep=0pt, label={\textcolor{accent}{\small\textbullet}}]
+  \begin{itemize}[leftmargin=14pt, itemsep=1.5pt, topsep=2pt, parsep=0pt, label={\textcolor{accent}{\small\textbullet}}]
     #4
   \end{itemize}
-  \vspace{4pt}
+  \vspace{3pt}
 }
 
 \newcommand{\educationEntry}[3]{
   \noindent
   \begin{tabularx}{\textwidth}{@{}X r@{}}
-    \textbf{#1} & \textcolor{subtext}{\small #2} \\
+    \textbf{#1} & \textcolor{accent}{\small #2} \\
     \textit{\textcolor{subtext}{#3}} & \\
   \end{tabularx}
-  \vspace{4pt}
+  \vspace{2pt}
 }
 
-\newcommand{\projectEntry}[3]{
+\newcommand{\projectEntry}[4]{
   \noindent
   \begin{tabularx}{\textwidth}{@{}X r@{}}
-    \textbf{#1} & \textcolor{lighttext}{\footnotesize\texttt{#2}} \\
+    \textbf{#1}~\textcolor{lighttext}{\footnotesize (#2)} & \textcolor{accent}{\footnotesize\texttt{#3}} \\
   \end{tabularx}
-  \vspace{1pt}
-  {\small\textcolor{subtext}{#3}}
-  \vspace{6pt}
+  \begin{itemize}[leftmargin=14pt, itemsep=1.5pt, topsep=1.5pt, parsep=0pt, label={\textcolor{accent}{\small\textbullet}}]
+    #4
+  \end{itemize}
+  \vspace{3pt}
 }
 
 \newcommand{\skillGroup}[2]{
-  \noindent\textbf{#1:} {\small #2} \\[4pt]
+  \noindent\textbf{#1:} {\small #2} \\[2.5pt]
 }
 
 % ---- Remove page numbers ----
 \pagestyle{empty}
 
 % ---- Tight lists ----
-\setlist[itemize]{leftmargin=16pt, itemsep=1pt, topsep=2pt, parsep=0pt}
+\setlist[itemize]{leftmargin=14pt, itemsep=1pt, topsep=1.5pt, parsep=0pt}
 
 \begin{document}
 
@@ -90,8 +91,8 @@
 %       HEADER
 % ====================
 \begin{center}
-  {\Huge\bfseries\textcolor{darktext}{Jay Thakkar}} \\[6pt]
-  {\large\textcolor{subtext}{Cybersecurity Enthusiast \textbar{} Full-Stack Developer \textbar{} Android Engineer}} \\[10pt]
+  {\Huge\bfseries\textcolor{darktext}{Jay Thakkar}} \\[4pt]
+  {\large\textcolor{subtext}{Software Developer \textbar{} Mobile App Engineer \textbar{} Applied AI Builder}} \\[6pt]
   {\small
     \faIcon{envelope}~\href{mailto:coderjt25@gmail.com}{coderjt25@gmail.com} \quad
     \faIcon{map-marker-alt}~Ahmedabad, Gujarat, India \quad
@@ -100,16 +101,14 @@
   }
 \end{center}
 
-\vspace{4pt}
+\vspace{2pt}
 
 % ====================
 %   PROFESSIONAL SUMMARY
 % ====================
 \section{Professional Summary}
 \small
-Motivated Computer Science undergraduate with hands-on experience in threat analysis, vulnerability management, and secure web development. Proven expertise in applying security frameworks, conducting thorough audits, and developing secure applications that meet stringent industry standards. Adept at leveraging modern development tools to proactively identify system weaknesses and implement scalable defense mechanisms.
-
-\vspace{2pt}
+Computer Science undergraduate building full-stack web platforms, native \& cross-platform mobile applications (React Native, Kotlin), and practical AI-powered products using Google Gemini and scikit-learn. Experienced in shipping real-time PostgreSQL backends, offline-first mobile apps, automated LLM pipelines, and secure-by-design software across three internships.
 
 % ====================
 %      EXPERIENCE
@@ -117,13 +116,21 @@ Motivated Computer Science undergraduate with hands-on experience in threat anal
 \section{Experience}
 
 \resumeEntry
+  {AI \& Machine Learning Intern}
+  {Nov 2026 — Dec 2026}
+  {AICTE -- Edunet Foundation $\cdot$ VOIS for Tech (Batch 2)}
+  {
+    \item Built a leakage-free scikit-learn ML classification pipeline across 3,276 water quality samples using median imputation and standard scaling.
+    \item Benchmarked Random Forest (66.31\% accuracy, 64.46\% precision), Decision Tree (46.68\% F1-score), and Logistic Regression models, exporting serialized \texttt{.pkl} pipelines and feature-importance insights.
+  }
+
+\resumeEntry
   {Cybersecurity Intern}
   {Nov 2025 — May 2026}
   {Unified Mentor Private Limited}
   {
-    \item Conducted comprehensive security assessments and vulnerability analyses across organizational systems, effectively identifying and mitigating critical security threats.
-    \item Executed continuous security monitoring activities and applied strict incident response procedures, maintaining system integrity and minimizing potential downtime.
-    \item Collaborated closely with cross-functional teams to seamlessly integrate security best practices and secure coding standards into active development pipelines.
+    \item Engineered Python and Flask automated analysis and monitoring tools (including PDF Sentinel) for static/behavioral inspection and reporting.
+    \item Conducted system assessments and collaborated with developers to integrate secure coding standards and validation practices into active pipelines.
   }
 
 \resumeEntry
@@ -131,8 +138,8 @@ Motivated Computer Science undergraduate with hands-on experience in threat anal
   {Aug 2023 — Sep 2023}
   {J K Food and Hospitality}
   {
-    \item Developed and deployed a robust Restaurant Management System, heavily focusing on secure user authentication, role-based access control, and strict data protection.
-    \item Applied critical frontend security measures, including rigorous input validation, data sanitization, and comprehensive Cross-Site Scripting (XSS) prevention techniques.
+    \item Developed and deployed a responsive Restaurant Management System with user authentication, role-based access control (RBAC), and structured data handling.
+    \item Implemented frontend hardening including strict input validation, sanitization, and XSS prevention measures.
   }
 
 % ====================
@@ -143,7 +150,7 @@ Motivated Computer Science undergraduate with hands-on experience in threat anal
 \educationEntry
   {Bachelor of Engineering}
   {Jul 2024 — May 2027}
-  {New LJ Institute of Engineering and Technology, LJ University}
+  {Gujarat Technological University (GTU) --- New LJ Institute of Engineering and Technology}
 
 \educationEntry
   {Diploma in Computer Engineering}
@@ -155,50 +162,58 @@ Motivated Computer Science undergraduate with hands-on experience in threat anal
 % ====================
 \section{Technical Skills}
 
-\skillGroup{Cloud/Tools}{GitHub, Vercel, Docker, Linux, IoT}
-\skillGroup{Security}{Cybersecurity, SIEM, REST, XSS Prevention}
-\skillGroup{Languages}{Python, JavaScript, HTML, CSS, C/C++}
-\skillGroup{Frameworks}{Express.js, Flask, Modular, Benchmark}
+\skillGroup{Languages}{Python, TypeScript, JavaScript, Kotlin, SQL, C/C++, HTML/CSS}
+\skillGroup{Web \& Mobile}{Next.js, React, React Native (Expo), Express.js, FastAPI, Flask, Jetpack Compose}
+\skillGroup{Practical AI \& Data}{Google Gemini API, LLM Workflows, scikit-learn, Pandas, ML Pipelines}
+\skillGroup{Databases \& Tools}{PostgreSQL, Supabase, Socket.IO, Docker, GitHub Actions, Vercel, Linux, RBAC}
 
 % ====================
 %      PROJECTS
 % ====================
 \section{Projects}
 
-\noindent\textbf{PDF Sentinel} \\
-\begin{itemize}[leftmargin=16pt, itemsep=1pt, topsep=2pt, parsep=0pt, label={\textcolor{accent}{\small\textbullet}}]
-  \item Developed a highly practical toolkit for the comprehensive static and behavioral analysis of malicious PDF files, successfully identifying phishing attempts, advanced exploits, and hidden payloads.
-  \item Engineered advanced features to systematically extract embedded objects, analyze malicious JavaScript execution, and deeply inspect file metadata to detect weaponized documents.
-\end{itemize}
-\vspace{6pt}
+\projectEntry
+  {Solace AI}
+  {\href{https://github.com/Coder-Jay00/Solace-AI}{GitHub}}
+  {React Native · TypeScript · Gemini · Supabase}
+  {
+    \item Built a cross-platform AI mental wellness companion using Expo SDK 58 and Supabase Edge Functions powered by Google Gemini (\texttt{gemini-3.1-flash-lite} with automatic failover).
+    \item Implemented offline-first mood journaling with bidirectional PostgreSQL sync, somatic breathing animations, Google OAuth PKCE sign-in, and an immediate crisis-safety interceptor.
+  }
 
-\noindent\textbf{Credential Attack Suite} \\
-\begin{itemize}[leftmargin=16pt, itemsep=1pt, topsep=2pt, parsep=0pt, label={\textcolor{accent}{\small\textbullet}}]
-  \item Engineered a highly modular credential auditing simulation suite to rigorously benchmark user password vulnerabilities against sophisticated dictionary, mutation, and brute-force attacks.
-  \item Synthesized Windows SAM and Linux shadow file formats to realistically model target environments, dynamically calculating entropy and estimated crack times at 10GH/s.
-\end{itemize}
-\vspace{6pt}
+\projectEntry
+  {AuctionMe}
+  {\href{https://github.com/Coder-Jay00/AuctionMe}{GitHub}}
+  {Next.js · Express.js · Socket.IO · PostgreSQL}
+  {
+    \item Architected a real-time online auction platform supporting live multi-user bidding and role-based access control (\texttt{BIDDER}, \texttt{HOST}, \texttt{ADMIN}).
+    \item Enforced concurrency integrity with PostgreSQL row-level locking (\texttt{SELECT ... FOR UPDATE}), atomic single-winner closing (\texttt{FOR UPDATE SKIP LOCKED}), DB-clock anti-sniping (+30s), and \texttt{scrypt} session auth.
+  }
 
-\noindent\textbf{Linux PrivEsc} \\
-\begin{itemize}[leftmargin=16pt, itemsep=1pt, topsep=2pt, parsep=0pt, label={\textcolor{accent}{\small\textbullet}}]
-  \item Built an automated, high-performance security scanner specifically designed to detect and flag common Linux privilege escalation vectors within local environments.
-  \item Performed extensive read-only behavioral analysis to meticulously identify complex system misconfigurations that could potentially allow an unauthorized attacker to gain root access.
-\end{itemize}
-\vspace{6pt}
+\projectEntry
+  {The Intelligence Brief}
+  {\href{https://github.com/Coder-Jay00/News}{GitHub}}
+  {Python · Gemini · GitHub Actions · Jetpack Compose}
+  {
+    \item Built a zero-cost headless AI news pipeline in Python and GitHub Actions that scrapes tech, AI, and security feeds every 12 hours, summarizes them with Gemini, and syncs to Supabase.
+    \item Delivered distraction-free digests to a web dashboard (\href{https://brief-iota.vercel.app}{brief-iota.vercel.app}) and native Jetpack Compose Android client with offline caching and trust badges.
+  }
 
-\noindent\textbf{Cartify (Co-Creator)} \\
-\begin{itemize}[leftmargin=16pt, itemsep=1pt, topsep=2pt, parsep=0pt, label={\textcolor{accent}{\small\textbullet}}]
-  \item Co-created an innovative IoT-integrated retail billing system featuring real-time dynamic inventory management, smart shopping cart tracking, and secure POS checkout.
-  \item Enforced rigorous security monitoring for shoplifting theft, cart collision detection, and implemented a comprehensive role-based access control (RBAC) authorization framework.
-\end{itemize}
-\vspace{6pt}
+\projectEntry
+  {Beats (Android Music App)}
+  {\href{https://jayportfolio-one.vercel.app/beats.html}{App Page}}
+  {Kotlin · ExoPlayer · Room DB · Material 3}
+  {
+    \item Engineered a native Android music streaming player using ExoPlayer, Room DB, Retrofit, and Coroutines for seamless online streaming and offline downloads.
+    \item Implemented real-time synchronized lyrics, dynamic Material 3 artwork theming, sleep timer, and full Bluetooth media playback controls.
+  }
 
 % ====================
 %    CERTIFICATIONS
 % ====================
 \section{Certifications}
 
-\begin{itemize}[leftmargin=16pt, itemsep=2pt, label={\textcolor{accent}{\small$\diamond$}}]
+\begin{itemize}[leftmargin=14pt, itemsep=1.5pt, label={\textcolor{accent}{\small$\diamond$}}]
   \item Tata Cybersecurity Analyst Job Simulation \textcolor{lighttext}{\small— Threat intelligence \& security operations}
   \item AIG Shields Up: Cybersecurity Simulation \textcolor{lighttext}{\small— Applied cybersecurity \& incident response}
   \item The Cybersecurity Threat Landscape \textcolor{lighttext}{\small— Current threats, attack vectors, \& defense mechanisms}

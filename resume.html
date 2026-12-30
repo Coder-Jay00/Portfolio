@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jay Thakkar — Resume. Cybersecurity Enthusiast & Developer.">
+    <meta name="description" content="Jay Thakkar — Resume. Software, App & Applied AI Developer.">
     <title>Jay Thakkar — Resume</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,14 +22,14 @@
         }
 
         :root {
-            --bg: #06060b;
-            --bg-card: rgba(15, 15, 25, 0.7);
-            --text: #e8e8ef;
-            --text-secondary: #a0a0b5;
-            --text-muted: #6b6b85;
-            --accent: #00d4ff;
-            --accent-secondary: #7c3aed;
-            --gradient: linear-gradient(135deg, #00d4ff 0%, #7c3aed 50%, #f472b6 100%);
+            --bg: #07080f;
+            --bg-card: rgba(15, 17, 28, 0.72);
+            --text: #eef0f7;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --accent: #818cf8;
+            --accent-secondary: #38bdf8;
+            --gradient: linear-gradient(135deg, #6366f1 0%, #38bdf8 55%, #34d399 100%);
             --border: rgba(255, 255, 255, 0.06);
         }
 
@@ -46,12 +46,17 @@
         }
 
         /* Print Styles */
+        @page {
+            size: A4;
+            margin: 8mm 11mm;
+        }
+
         @media print {
             body {
                 background: white;
-                color: #1a1a2e;
-                font-size: 10pt;
-                line-height: 1.4;
+                color: #111827;
+                font-size: 8.2pt;
+                line-height: 1.24;
             }
 
             .resume-container {
@@ -69,66 +74,169 @@
             .resume-header {
                 background: none !important;
                 border: none !important;
-                padding: 0 0 12px !important;
-                margin-bottom: 16px !important;
-                border-bottom: 2px solid #1a1a2e !important;
+                padding: 0 0 6px !important;
+                margin-bottom: 4px !important;
+                border-bottom: 2px solid #4f46e5 !important;
             }
 
             .header-name {
                 background: none !important;
-                -webkit-text-fill-color: #1a1a2e !important;
-                font-size: 22pt !important;
+                -webkit-text-fill-color: #111827 !important;
+                font-size: 18.5pt !important;
+                margin-bottom: 2px !important;
             }
 
             .header-title {
-                color: #444 !important;
+                color: #374151 !important;
+                font-size: 9pt !important;
+                margin-bottom: 4px !important;
+            }
+
+            .header-contacts {
+                gap: 12px !important;
+                font-size: 7.5pt !important;
             }
 
             .header-contacts a,
             .header-contacts span {
-                color: #333 !important;
+                color: #374151 !important;
+            }
+
+            .header-contacts i {
+                color: #4f46e5 !important;
             }
 
             .resume-section {
-                padding: 8px 0 !important;
-                border-bottom: 1px solid #ddd !important;
+                padding: 5px 0 !important;
+                border-bottom: 1px solid #e5e7eb !important;
             }
 
             .section-heading {
-                font-size: 11pt !important;
-                color: #1a1a2e !important;
+                font-size: 8.8pt !important;
+                color: #111827 !important;
                 background: none !important;
-                -webkit-text-fill-color: #1a1a2e !important;
-                border-bottom: 1px solid #999 !important;
-                padding-bottom: 2px !important;
-                margin-bottom: 8px !important;
+                -webkit-text-fill-color: #111827 !important;
+                border-bottom: 1px solid #cbd5e1 !important;
+                padding-left: 0 !important;
+                padding-bottom: 1px !important;
+                margin-bottom: 4px !important;
             }
 
             .section-heading::before {
                 display: none !important;
             }
 
-            .exp-company,
-            .edu-school,
+            .summary-text {
+                font-size: 7.8pt !important;
+                line-height: 1.3 !important;
+                color: #374151 !important;
+            }
+
+            .exp-item,
+            .project-item {
+                margin-bottom: 5px !important;
+                break-inside: avoid;
+            }
+
+            .edu-item {
+                margin-bottom: 3px !important;
+                break-inside: avoid;
+            }
+
+            .exp-role,
+            .edu-degree,
             .project-name {
-                color: #333 !important;
+                font-size: 8.6pt !important;
+                color: #111827 !important;
+            }
+
+            .project-row {
+                gap: 4px !important;
+                margin-bottom: 1px !important;
+            }
+
+            .exp-company,
+            .edu-school {
+                font-size: 7.6pt !important;
+                color: #4b5563 !important;
+                margin-bottom: 2px !important;
             }
 
             .exp-date,
-            .edu-date {
-                color: #555 !important;
+            .edu-date,
+            .project-tech-inline {
+                font-size: 6.9pt !important;
+                color: #4f46e5 !important;
+            }
+
+            .exp-bullets li {
+                font-size: 7.55pt !important;
+                line-height: 1.24 !important;
+                color: #374151 !important;
+                margin-bottom: 1px !important;
+                padding-left: 12px !important;
+            }
+
+            .exp-bullets li::before {
+                color: #4f46e5 !important;
+            }
+
+            .skills-group {
+                display: flex;
+                align-items: baseline;
+                gap: 6px;
+                margin-bottom: 3px !important;
+            }
+
+            .skills-label {
+                font-size: 7.6pt !important;
+                color: #111827 !important;
+                min-width: 100px;
+                margin-bottom: 0 !important;
+            }
+
+            .skills-pills {
+                gap: 4px !important;
             }
 
             .skill-pill {
-                background: #f0f0f0 !important;
-                color: #333 !important;
-                border: 1px solid #ccc !important;
+                background: #f1f5f9 !important;
+                color: #1e293b !important;
+                border: 1px solid #cbd5e1 !important;
+                font-size: 6.5pt !important;
+                padding: 1px 5px !important;
+            }
+
+            .certs-list {
+                gap: 2px 14px !important;
             }
 
             .cert-item {
                 background: none !important;
                 border: none !important;
-                padding: 2px 0 !important;
+                padding: 1px 0 1px 11px !important;
+                font-size: 7.3pt !important;
+                color: #1f2937 !important;
+                line-height: 1.22 !important;
+            }
+
+            .cert-item::before {
+                color: #4f46e5 !important;
+            }
+
+            .cert-source {
+                color: #4b5563 !important;
+                font-size: 6.8pt !important;
+            }
+
+            .project-link-inline {
+                color: #4f46e5 !important;
+                font-size: 6.8pt !important;
+                margin-left: 6px !important;
+            }
+
+            code {
+                font-size: 7pt !important;
             }
         }
 
@@ -137,8 +245,8 @@
             position: fixed;
             inset: 0;
             z-index: -1;
-            background: radial-gradient(ellipse at 20% 30%, rgba(0, 212, 255, 0.04) 0%, transparent 50%),
-                radial-gradient(ellipse at 80% 70%, rgba(124, 58, 237, 0.03) 0%, transparent 50%);
+            background: radial-gradient(ellipse at 20% 30%, rgba(99, 102, 241, 0.07) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 70%, rgba(56, 189, 248, 0.05) 0%, transparent 50%);
         }
 
         /* Layout */
@@ -198,7 +306,7 @@
         .topbar-btn.outline {
             background: transparent;
             color: var(--accent);
-            border: 1px solid rgba(0, 212, 255, 0.25);
+            border: 1px solid rgba(129, 140, 248, 0.3);
         }
 
         .topbar-btn:hover {
@@ -413,11 +521,23 @@
             font-family: 'JetBrains Mono', monospace;
             font-size: 0.72rem;
             padding: 4px 12px;
-            background: rgba(0, 212, 255, 0.06);
-            border: 1px solid rgba(0, 212, 255, 0.12);
+            background: rgba(99, 102, 241, 0.08);
+            border: 1px solid rgba(129, 140, 248, 0.18);
             border-radius: 6px;
             color: var(--accent);
             font-weight: 500;
+        }
+
+        .project-link-inline {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.75rem;
+            font-family: 'JetBrains Mono', monospace;
+            margin-left: 8px;
+        }
+
+        .project-link-inline:hover {
+            text-decoration: underline;
         }
 
         /* Projects */
@@ -583,7 +703,7 @@
         <!-- Header -->
         <header class="resume-header">
             <h1 class="header-name">Jay Thakkar</h1>
-            <p class="header-title">Cybersecurity Enthusiast · Full-Stack Developer · Android Engineer</p>
+            <p class="header-title">Software Developer · Mobile App Engineer · Applied AI Builder</p>
             <div class="header-contacts">
                 <a href="mailto:coderjt25@gmail.com">
                     <i class="fas fa-envelope"></i> coderjt25@gmail.com
@@ -602,7 +722,7 @@
         <section class="resume-section">
             <h2 class="section-heading">Professional Summary</h2>
             <p class="summary-text">
-                Motivated Computer Science undergraduate with hands-on experience in threat analysis, vulnerability management, and secure web development. Proven expertise in applying security frameworks, conducting thorough audits, and developing secure applications that meet stringent industry standards. Adept at leveraging modern development tools to proactively identify system weaknesses and implement scalable defense mechanisms.
+                Computer Science undergraduate building full-stack web platforms, native &amp; cross-platform mobile applications (React Native, Kotlin), and practical AI-powered products using Google Gemini and scikit-learn. Experienced in shipping real-time PostgreSQL backends, offline-first mobile apps, automated LLM pipelines, and secure-by-design software across three internships.
             </p>
         </section>
 
@@ -612,14 +732,25 @@
 
             <div class="exp-item">
                 <div class="exp-row">
+                    <span class="exp-role">AI &amp; Machine Learning Intern</span>
+                    <span class="exp-date">Nov 2026 — Dec 2026</span>
+                </div>
+                <div class="exp-company">AICTE – Edunet Foundation · VOIS for Tech (Batch 2)</div>
+                <ul class="exp-bullets">
+                    <li>Built a leakage-free scikit-learn ML classification pipeline across 3,276 water quality samples using median imputation and standard scaling.</li>
+                    <li>Benchmarked Random Forest (66.31% accuracy, 64.46% precision), Decision Tree (46.68% F1-score), and Logistic Regression models, exporting serialized <code>.pkl</code> pipelines and feature-importance insights.</li>
+                </ul>
+            </div>
+
+            <div class="exp-item">
+                <div class="exp-row">
                     <span class="exp-role">Cybersecurity Intern</span>
                     <span class="exp-date">Nov 2025 — May 2026</span>
                 </div>
                 <div class="exp-company">Unified Mentor Private Limited</div>
                 <ul class="exp-bullets">
-                    <li>Conducted comprehensive security assessments and vulnerability analyses across organizational systems, effectively identifying and mitigating critical security threats.</li>
-                    <li>Executed continuous security monitoring activities and applied strict incident response procedures, maintaining system integrity and minimizing potential downtime.</li>
-                    <li>Collaborated closely with cross-functional teams to seamlessly integrate security best practices and secure coding standards into active development pipelines.</li>
+                    <li>Engineered Python and Flask automated analysis and monitoring tools (including PDF Sentinel) for static/behavioral inspection and reporting.</li>
+                    <li>Conducted system assessments and collaborated with developers to integrate secure coding standards and validation practices into active pipelines.</li>
                 </ul>
             </div>
 
@@ -630,8 +761,8 @@
                 </div>
                 <div class="exp-company">J K Food and Hospitality</div>
                 <ul class="exp-bullets">
-                    <li>Developed and deployed a robust Restaurant Management System, heavily focusing on secure user authentication, role-based access control, and strict data protection.</li>
-                    <li>Applied critical frontend security measures, including rigorous input validation, data sanitization, and comprehensive Cross-Site Scripting (XSS) prevention techniques.</li>
+                    <li>Developed and deployed a responsive Restaurant Management System with user authentication, role-based access control (RBAC), and structured data handling.</li>
+                    <li>Implemented frontend hardening including strict input validation, sanitization, and XSS prevention measures.</li>
                 </ul>
             </div>
         </section>
@@ -645,7 +776,7 @@
                     <span class="edu-degree">Bachelor of Engineering</span>
                     <span class="edu-date">Jul 2024 — May 2027</span>
                 </div>
-                <div class="edu-school">New LJ Institute of Engineering and Technology, LJ University</div>
+                <div class="edu-school">Gujarat Technological University (GTU) — New LJ Institute of Engineering and Technology</div>
             </div>
 
             <div class="edu-item">
@@ -662,41 +793,50 @@
             <h2 class="section-heading">Technical Skills</h2>
 
             <div class="skills-group">
-                <div class="skills-label">Cloud/Tools</div>
-                <div class="skills-pills">
-                    <span class="skill-pill">GitHub</span>
-                    <span class="skill-pill">Vercel</span>
-                    <span class="skill-pill">Docker</span>
-                    <span class="skill-pill">Linux</span>
-                    <span class="skill-pill">IoT</span>
-                </div>
-            </div>
-            <div class="skills-group">
-                <div class="skills-label">Security</div>
-                <div class="skills-pills">
-                    <span class="skill-pill">Cybersecurity</span>
-                    <span class="skill-pill">SIEM</span>
-                    <span class="skill-pill">REST</span>
-                    <span class="skill-pill">XSS Prevention</span>
-                </div>
-            </div>
-            <div class="skills-group">
                 <div class="skills-label">Languages</div>
                 <div class="skills-pills">
                     <span class="skill-pill">Python</span>
+                    <span class="skill-pill">TypeScript</span>
                     <span class="skill-pill">JavaScript</span>
-                    <span class="skill-pill">HTML</span>
-                    <span class="skill-pill">CSS</span>
+                    <span class="skill-pill">Kotlin</span>
+                    <span class="skill-pill">SQL</span>
                     <span class="skill-pill">C/C++</span>
+                    <span class="skill-pill">HTML/CSS</span>
                 </div>
             </div>
             <div class="skills-group">
-                <div class="skills-label">Frameworks</div>
+                <div class="skills-label">Web &amp; Mobile</div>
                 <div class="skills-pills">
+                    <span class="skill-pill">Next.js</span>
+                    <span class="skill-pill">React</span>
+                    <span class="skill-pill">React Native (Expo)</span>
                     <span class="skill-pill">Express.js</span>
+                    <span class="skill-pill">FastAPI</span>
                     <span class="skill-pill">Flask</span>
-                    <span class="skill-pill">Modular</span>
-                    <span class="skill-pill">Benchmark</span>
+                    <span class="skill-pill">Jetpack Compose</span>
+                </div>
+            </div>
+            <div class="skills-group">
+                <div class="skills-label">Practical AI &amp; Data</div>
+                <div class="skills-pills">
+                    <span class="skill-pill">Google Gemini API</span>
+                    <span class="skill-pill">LLM Workflows</span>
+                    <span class="skill-pill">scikit-learn</span>
+                    <span class="skill-pill">Pandas</span>
+                    <span class="skill-pill">ML Pipelines</span>
+                </div>
+            </div>
+            <div class="skills-group">
+                <div class="skills-label">Databases &amp; Tools</div>
+                <div class="skills-pills">
+                    <span class="skill-pill">PostgreSQL</span>
+                    <span class="skill-pill">Supabase</span>
+                    <span class="skill-pill">Socket.IO</span>
+                    <span class="skill-pill">Docker</span>
+                    <span class="skill-pill">GitHub Actions</span>
+                    <span class="skill-pill">Vercel</span>
+                    <span class="skill-pill">Linux</span>
+                    <span class="skill-pill">RBAC</span>
                 </div>
             </div>
         </section>
@@ -707,41 +847,57 @@
 
             <div class="project-item">
                 <div class="project-row">
-                    <span class="project-name">PDF Sentinel</span>
+                    <div>
+                        <span class="project-name">Solace AI</span>
+                        <a class="project-link-inline" href="https://github.com/Coder-Jay00/Solace-AI" target="_blank" rel="noopener noreferrer">github.com/Coder-Jay00/Solace-AI</a>
+                    </div>
+                    <span class="project-tech-inline">React Native · TypeScript · Google Gemini · Supabase</span>
                 </div>
                 <ul class="exp-bullets">
-                    <li>Developed a highly practical toolkit for the comprehensive static and behavioral analysis of malicious PDF files, successfully identifying phishing attempts, advanced exploits, and hidden payloads.</li>
-                    <li>Engineered advanced features to systematically extract embedded objects, analyze malicious JavaScript execution, and deeply inspect file metadata to detect weaponized documents.</li>
+                    <li>Built a cross-platform AI mental wellness companion using Expo SDK 58 and Supabase Edge Functions powered by Google Gemini (<code>gemini-3.1-flash-lite</code> with automatic failover).</li>
+                    <li>Implemented offline-first mood journaling with bidirectional PostgreSQL sync, somatic breathing animations, Google OAuth PKCE sign-in, and an immediate crisis-safety interceptor.</li>
                 </ul>
             </div>
 
             <div class="project-item">
                 <div class="project-row">
-                    <span class="project-name">Credential Attack Suite</span>
+                    <div>
+                        <span class="project-name">AuctionMe</span>
+                        <a class="project-link-inline" href="https://github.com/Coder-Jay00/AuctionMe" target="_blank" rel="noopener noreferrer">github.com/Coder-Jay00/AuctionMe</a>
+                    </div>
+                    <span class="project-tech-inline">Next.js · Express.js · Socket.IO · PostgreSQL</span>
                 </div>
                 <ul class="exp-bullets">
-                    <li>Engineered a highly modular credential auditing simulation suite to rigorously benchmark user password vulnerabilities against sophisticated dictionary, mutation, and brute-force attacks.</li>
-                    <li>Synthesized Windows SAM and Linux shadow file formats to realistically model target environments, dynamically calculating entropy and estimated crack times at 10GH/s.</li>
+                    <li>Architected a real-time online auction platform supporting live multi-user bidding and role-based access control (<code>BIDDER</code>, <code>HOST</code>, <code>ADMIN</code>).</li>
+                    <li>Enforced concurrency integrity with PostgreSQL row-level locking (<code>SELECT ... FOR UPDATE</code>), atomic single-winner closing (<code>FOR UPDATE SKIP LOCKED</code>), DB-clock anti-sniping (+30s), and <code>scrypt</code> session auth.</li>
                 </ul>
             </div>
 
             <div class="project-item">
                 <div class="project-row">
-                    <span class="project-name">Linux PrivEsc</span>
+                    <div>
+                        <span class="project-name">The Intelligence Brief</span>
+                        <a class="project-link-inline" href="https://github.com/Coder-Jay00/News" target="_blank" rel="noopener noreferrer">github.com/Coder-Jay00/News</a>
+                    </div>
+                    <span class="project-tech-inline">Python · Google Gemini · GitHub Actions · Jetpack Compose</span>
                 </div>
                 <ul class="exp-bullets">
-                    <li>Built an automated, high-performance security scanner specifically designed to detect and flag common Linux privilege escalation vectors within local environments.</li>
-                    <li>Performed extensive read-only behavioral analysis to meticulously identify complex system misconfigurations that could potentially allow an unauthorized attacker to gain root access.</li>
+                    <li>Built a zero-cost headless AI news pipeline in Python and GitHub Actions that scrapes tech, AI, and security feeds every 12 hours, summarizes them with Gemini, and syncs to Supabase.</li>
+                    <li>Delivered distraction-free digests to a web dashboard (<code>brief-iota.vercel.app</code>) and native Jetpack Compose Android client with offline caching and trust badges.</li>
                 </ul>
             </div>
 
             <div class="project-item">
                 <div class="project-row">
-                    <span class="project-name">Cartify (Co-Creator)</span>
+                    <div>
+                        <span class="project-name">Beats (Android Music App)</span>
+                        <a class="project-link-inline" href="https://jayportfolio-one.vercel.app/beats.html" target="_blank" rel="noopener noreferrer">jayportfolio-one.vercel.app/beats.html</a>
+                    </div>
+                    <span class="project-tech-inline">Kotlin · ExoPlayer · Room DB · Material 3</span>
                 </div>
                 <ul class="exp-bullets">
-                    <li>Co-created an innovative IoT-integrated retail billing system featuring real-time dynamic inventory management, smart shopping cart tracking, and secure POS checkout.</li>
-                    <li>Enforced rigorous security monitoring for shoplifting theft, cart collision detection, and implemented a comprehensive role-based access control (RBAC) authorization framework.</li>
+                    <li>Engineered a native Android music streaming player using ExoPlayer, Room DB, Retrofit, and Coroutines for seamless online streaming and offline downloads.</li>
+                    <li>Implemented real-time synchronized lyrics, dynamic Material 3 artwork theming, sleep timer, and full Bluetooth media playback controls.</li>
                 </ul>
             </div>
         </section>
